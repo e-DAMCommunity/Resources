@@ -150,13 +150,13 @@ Note: For students who are opting for unpaid resources should match their topic 
 | 53 | Coding Practice | Connecting and Shaping Data | 2nd video |
 | 54 | Coding Practice | Connecting and Shaping Data | 3rd video |
 | 55 | Coding Practice | Connecting and Shaping Data | 4th video |
-| 56 | Coding Practice | Connecting and Shaping Data | 5th video |
-| 57 | Coding Practice | Creating Tables and Relations | 6th video  |
-| 58 | Coding Practice | Creating Tables and Relations | 7th video  |
-| 59 | Coding Practice | Creating Tables and Relations | 8th video  |
-| 60 | Coding Practice | Creating Tables and Relations | 9th video  |
-| 61 | Coding Practice | Creating Tables and Relations | 10th video |
-| 62 | Coding Practice | Creating Tables and Relations | 11th video |
+| 56 | Data Visualization |
+| 57 | Data Analysis |
+| 58 | Performing EDA | 
+| 59 | Feature Engineering |
+| 60 | Statistics |
+| 61 | Libraries of DataScience | 
+| 62 | Making Graphs | 
 | 63-70 | Coding Practice | DAX | Videos in Intermediate Excel |
 | 70-75 | Coding Practice | Visualize | Videos in Intermediate Excel |
 | 76-80 | Coding Practice | Capstone Project | Videos in Intermediate Excel |
