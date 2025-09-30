@@ -6,7 +6,14 @@
 **_#50DaysOfFrontendWebDev_**
 This is an initiation which is for freshers and any person who wishes to learn **_Frontend Web Development_** with a roadmap, resources, practical experience, and guidance/mentorship. This is a part of **_#100DaysofWebDevelopment_**
 
+
 ## Mentor Details
+
+**Name** : _Varshita Posani_ , Frontend Web Developer.\
+**LinkedIn** : <a href="https://www.linkedin.com/in/varshita-posani-9a0807298/" target="_blank">LinkedIn</a>\
+**Email** : <a href="mailto:varshitaposani.05@gmail.com" target="_blank">Email</a>
+
+## Past Mentor Details
 **Name** : _Shakir Farhan_ , Full-Stack Web Developer.\
 **Mobile Number** : 9391634115\
 **LinkedIn** : <a href="https://www.linkedin.com/in/shak1rfarhan/" target="_blank">LinkedIn</a>\
@@ -131,6 +138,10 @@ As of now you have some knowledge of HTML, CSS. Start building ***projects***. I
 3. Try to **clone some websites**, like :
 	- A basic landing page: This could include a header, a hero image or banner, some sections to highlight features or products, and a footer. You could use HTML to structure the content and CSS to style it. 
 	- A portfolio website: This could showcase your work and projects, and include an about section, a contact form, and links to your social media profiles. You could use HTML to structure the content and CSS to style it and add transitions and animations.
+
+---
+
+### Day 20 - ***NEW MILESTONE*** - 🥉 Great job! You've successfully reached Level - I (Bronze Level). Keep learning to unlock more levels.
 
 ---
 
@@ -262,6 +273,14 @@ Going through their official documentations is really enough for knowing how to 
 
 ---
 
+### Day 50 - ***ANOTHER MILESTONE*** - 🥈 Great job! You've successfully reached Level - II (Silver Level). 
+
+---
+
+### Now that you've completed the basics of frontend, Start your backend development journey from the <a href="https://github.com/e-DAMCommunity/Resources/blob/main/BackEndDev.md">Backend Web Development RoadMap</a>, reach more levels, and progress in your full-stack development journey.
+
+---
+
 **_Remember :_**
 
 This is just a detailed roadmap we provided.\
@@ -276,4 +295,6 @@ Don't try to remember codes, styles, tags etc. There is no need of remembering t
 	<div><b>Backend Web Development Complete Roadmap : </b></div>
 	<a href="https://github.com/e-DAMCommunity/Resources/blob/main/BackEndDev.md">Backend Web Development RoadMap</a>
 </div>
+
+
 

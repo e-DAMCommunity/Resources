@@ -5,8 +5,17 @@
 
 <p> This is an intitiation which is for freshers and any person who wishes to learn any technology with a roadmap, resources, practical experience, and guidence/mentorship. </p>
 
-## Mentor Details:
 
+## Mentor Details:
+### Mentor 1
+- Name:  Jadav Gajanand
+- LinkedIn: [Click Here](https://www.linkedin.com/in/jadav-gajanand-3aa946290/)
+- GitHub: [Click Here](github.com/Jadav-Gajanand-19 )
+## Mentor 2
+- Name: Nikhilesh Kamalapurkar
+- LinkedIn: [Click Here](https://www.linkedin.com/in/nikhileshkamalapurkar/)
+
+## Past Mentor Details:
  1. Name:  **Vishnu Sai Nadella (SD)**
  2. LinkedIn: [Click Here](https://www.linkedin.com/in/vishnu-nadella-007/)
  3. GitHub: [Click Here](https://www.github.com/VishnuNadella)
@@ -121,3 +130,7 @@ Video Tutorial: [Click Here](https://www.youtube.com/watch?v=pqNCD_5r0IU&t=748s)
 - OpenAI chatGPT: [Click Here](https://chat.openai.com/chat)
 - OpenAI Dall-E2: [Click Here](https://openai.com/blog/dall-e/)
 - Google: [Click Here](https://ai.google/)
+
+
+
+
